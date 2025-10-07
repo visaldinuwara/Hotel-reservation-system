@@ -10,8 +10,8 @@ import lombok.Setter;
 @AllArgsConstructor
 @NoArgsConstructor
 public class customer_info_DTO {
-    private String Customer_id;
-    private String Customer_name;
+    private String Customer_Id;
+    private String Customer_Name;
     private String Phone_Number;
     private String City;
     private String Adress;

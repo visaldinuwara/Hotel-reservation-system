@@ -38,4 +38,16 @@ public class dashBoardController {
         stage.setScene(new Scene(root));
         stage.show();
     }
+
+    public void roomStaffButton(ActionEvent actionEvent) {
+        Parent root;
+        try {
+            root = FXMLLoader.load(getClass().getResource("/View/staffInfo.fxml"));
+        } catch (IOException e) {
+            throw new RuntimeException(e);
+        }
+        Stage stage = new Stage();
+        stage.setScene(new Scene(root));
+        stage.show();
+    }
 }

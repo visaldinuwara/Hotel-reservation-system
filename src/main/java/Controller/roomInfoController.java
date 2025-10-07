@@ -61,8 +61,6 @@ public class roomInfoController implements Initializable {
                 txtRoomDescription.setText(t1.getDescription());
                 txtRoomType.setText(t1.getType());
                 txtRoomPrice.setText(String.valueOf(t1.getRoomPrice()));
-
-
             }
         });
 

@@ -12,6 +12,7 @@
 
         <Button fx:id="customerInfoButton" onAction="#customerInfoButton" prefWidth="200.0" text="Customer Info" />
         <Button fx:id="roomInfoButton" onAction="#roomInfoButton" prefWidth="200.0" text="Room Info" />
+      <Button fx:id="roomStaffButton" layoutX="10.0" layoutY="73.0" onAction="#roomStaffButton" prefWidth="200.0" text="Staff Info" />
     </VBox>
 
 </AnchorPane>

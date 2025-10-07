@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="880.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.staffInfoController">
+
+    <!-- Title -->
+    <Label layoutX="330.0" layoutY="10.0" text="Staff Information">
+        <font>
+            <Font name="Segoe UI Bold" size="20.0" />
+        </font>
+    </Label>
+
+    <!-- Table -->
+    <TableView fx:id="tblStaffInfo" layoutX="15.0" layoutY="50.0" prefHeight="300.0" prefWidth="850.0">
+        <columns>
+            <TableColumn fx:id="colStaffId" prefWidth="100.0" text="Staff ID" />
+            <TableColumn fx:id="colStaffName" prefWidth="150.0" text="Name" />
+            <TableColumn fx:id="colRole" prefWidth="150.0" text="Role" />
+            <TableColumn fx:id="colEmail" prefWidth="200.0" text="Email" />
+            <TableColumn fx:id="colPhoneNumber" prefWidth="150.0" text="Phone" />
+            <TableColumn fx:id="colSalary" prefWidth="100.0" text="Salary" />
+        </columns>
+    </TableView>
+
+    <!-- Input Section Label -->
+    <Label layoutX="30.0" layoutY="370.0" text="Add / Edit Staff Details">
+        <font>
+            <Font name="Segoe UI Semibold" size="16.0" />
+        </font>
+    </Label>
+
+    <!-- TextFields -->
+    <TextField fx:id="txtStaffId" layoutX="30.0" layoutY="400.0" prefWidth="120.0" promptText="Staff ID" />
+    <TextField fx:id="txtStaffName" layoutX="160.0" layoutY="400.0" prefWidth="150.0" promptText="Name" />
+    <TextField fx:id="txtRole" layoutX="320.0" layoutY="400.0" prefWidth="120.0" promptText="Role" />
+    <TextField fx:id="txtEmail" layoutX="450.0" layoutY="400.0" prefWidth="200.0" promptText="Email" />
+    <TextField fx:id="txtPhoneNumber" layoutX="30.0" layoutY="450.0" prefWidth="200.0" promptText="Phone" />
+    <TextField fx:id="txtSalary" layoutX="240.0" layoutY="450.0" prefWidth="120.0" promptText="Salary" />
+
+    <!-- Buttons -->
+    <Button fx:id="btnAddStaff" layoutX="380.0" layoutY="450.0" onAction="#btnAddStaff" prefWidth="100.0" text="Add" />
+    <Button fx:id="btnRemoveStaff" layoutX="490.0" layoutY="450.0" onAction="#btnRemoveStaff" prefWidth="100.0" text="Remove" />
+    <Button fx:id="btnCancelStaff" layoutX="600.0" layoutY="450.0" prefWidth="100.0" text="Cancel" />
+
+</AnchorPane>
